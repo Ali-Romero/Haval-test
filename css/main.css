@@ -239,6 +239,7 @@ body.menu-open {
   flex: 1;
   color: var(--color-white);
   position: relative;
+  background-color: #252525;
 }
 
 .section-main__bg {
